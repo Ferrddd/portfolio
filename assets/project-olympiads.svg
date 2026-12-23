@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Достижения в олимпиадах, грантах и стипендиях">
+  <rect width="800" height="500" fill="#1B3B2E"/>
+  <rect x="20" y="20" width="760" height="460" fill="none" stroke="#426958" stroke-width="1"/>
+  <rect x="0" y="0" width="18" height="500" fill="#D4AF7A"/>
+
+  <text x="58" y="68" font-family="Georgia, Liberation Serif, serif" font-size="13" font-style="italic" fill="#C2D6CA">04 — олимпиады, гранты и стипендии</text>
+  <text x="58" y="106" font-family="Georgia, Liberation Serif, serif" font-size="30" fill="#F5F2EB">Академические результаты</text>
+  <line x1="58" y1="126" x2="740" y2="126" stroke="#426958" stroke-width="1"/>
+
+  <!-- Big editorial numerals -->
+  <text x="58" y="200" font-family="Georgia, Liberation Serif, serif" font-size="56" fill="#D4AF7A">2×</text>
+  <text x="58" y="226" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#DCE5DF">стипендия «Газпром нефть»</text>
+
+  <line x1="286" y1="148" x2="286" y2="240" stroke="#426958" stroke-width="1"/>
+  <text x="314" y="200" font-family="Georgia, Liberation Serif, serif" font-size="56" fill="#F5F2EB">3×</text>
+  <text x="314" y="226" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#DCE5DF">призёр студтрека НТО</text>
+
+  <line x1="542" y1="148" x2="542" y2="240" stroke="#426958" stroke-width="1"/>
+  <text x="570" y="200" font-family="Georgia, Liberation Serif, serif" font-size="56" fill="#D4AF7A">5,0</text>
+  <text x="570" y="226" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#DCE5DF">первая зимняя сессия</text>
+
+  <line x1="58" y1="264" x2="740" y2="264" stroke="#426958" stroke-width="1"/>
+  <text x="58" y="302" font-family="Georgia, Liberation Serif, serif" font-size="15" font-style="italic" fill="#D4AF7A">Гранты</text>
+  <text x="190" y="302" font-family="Liberation Sans, Arial, sans-serif" font-size="14.5" fill="#F5F2EB">Максимальный базовый грант Центрального Университета; грант Газпром нефти</text>
+
+  <line x1="58" y1="328" x2="740" y2="328" stroke="#426958" stroke-width="1"/>
+  <text x="58" y="366" font-family="Georgia, Liberation Serif, serif" font-size="15" font-style="italic" fill="#D4AF7A">НТО (студ.)</text>
+  <text x="190" y="366" font-family="Liberation Sans, Arial, sans-serif" font-size="14.5" fill="#F5F2EB">«Цифровое месторождение» · «Бизнес-приложения» · «Инженерия»</text>
+
+  <line x1="58" y1="392" x2="740" y2="392" stroke="#426958" stroke-width="1"/>
+  <text x="58" y="430" font-family="Georgia, Liberation Serif, serif" font-size="15" font-style="italic" fill="#D4AF7A">Школьные</text>
+  <text x="190" y="430" font-family="Liberation Sans, Arial, sans-serif" font-size="14.5" fill="#F5F2EB">Призёр САММАТ, НТО (автоматизация БП), РАНХиГС; медаль за 11 класс</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Хакатоны и проекты в области Data Science">
+  <rect width="800" height="500" fill="#ECE8DF"/>
+  <rect x="20" y="20" width="760" height="460" fill="none" stroke="#B8B1A2" stroke-width="1"/>
+  <rect x="0" y="0" width="18" height="500" fill="#2F5E4A"/>
+
+  <text x="58" y="68" font-family="Georgia, Liberation Serif, serif" font-size="13" font-style="italic" fill="#2F5E4A">03 — хакатоны и прикладной ML</text>
+  <text x="58" y="106" font-family="Georgia, Liberation Serif, serif" font-size="30" fill="#18201B">Соревнования и Data Science</text>
+
+  <!-- Editorial ledger rows -->
+  <line x1="58" y1="138" x2="740" y2="138" stroke="#1B3B2E" stroke-width="1.2"/>
+  <text x="58" y="176" font-family="Georgia, Liberation Serif, serif" font-size="19" fill="#18201B">Хакатон ПАО «Газпром нефть»</text>
+  <text x="740" y="176" text-anchor="end" font-family="Georgia, Liberation Serif, serif" font-size="14" font-style="italic" fill="#2F5E4A">финалист</text>
+  <text x="58" y="198" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">Командное ML-решение в рамках спецтрека TOP Data Science</text>
+
+  <line x1="58" y1="220" x2="740" y2="220" stroke="#CFCAC0" stroke-width="1"/>
+  <text x="58" y="256" font-family="Georgia, Liberation Serif, serif" font-size="19" fill="#18201B">«Нефтекод 2.0» и «Нефтекод»</text>
+  <text x="740" y="256" text-anchor="end" font-family="Georgia, Liberation Serif, serif" font-size="14" font-style="italic" fill="#4F5A53">участница</text>
+  <text x="58" y="278" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">Задачи по мультиагентным системам и анализу данных</text>
+
+  <line x1="58" y1="300" x2="740" y2="300" stroke="#CFCAC0" stroke-width="1"/>
+  <text x="58" y="336" font-family="Georgia, Liberation Serif, serif" font-size="19" fill="#18201B">Хакатон RASCAR</text>
+  <text x="740" y="336" text-anchor="end" font-family="Georgia, Liberation Serif, serif" font-size="14" font-style="italic" fill="#4F5A53">участница</text>
+  <text x="58" y="358" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">Быстрое прототипирование прикладных ИИ-решений</text>
+
+  <line x1="58" y1="380" x2="740" y2="380" stroke="#CFCAC0" stroke-width="1"/>
+  <text x="58" y="416" font-family="Georgia, Liberation Serif, serif" font-size="19" fill="#18201B">Авито DS Bootcamp · Т-Банк</text>
+  <text x="740" y="416" text-anchor="end" font-family="Georgia, Liberation Serif, serif" font-size="14" font-style="italic" fill="#9E744B">отбор пройден</text>
+  <text x="58" y="438" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">Решены все тех. задания буткемпа; пройден отбор на стажировку в Т-Банк</text>
+</svg>

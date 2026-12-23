@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Схема бионического протеза для сурдоперевода">
+  <rect width="800" height="500" fill="#F2EFE7"/>
+  <rect x="20" y="20" width="760" height="460" fill="none" stroke="#B8B1A2" stroke-width="1"/>
+  <rect x="0" y="0" width="18" height="500" fill="#1B3B2E"/>
+
+  <text x="58" y="68" font-family="Georgia, Liberation Serif, serif" font-size="13" font-style="italic" fill="#4F6B5B">01 — инженерный проект, в разработке</text>
+  <text x="58" y="106" font-family="Georgia, Liberation Serif, serif" font-size="30" fill="#18201B">Бионический протез для сурдоперевода</text>
+  <line x1="58" y1="126" x2="740" y2="126" stroke="#CFCAC0" stroke-width="1"/>
+
+  <!-- Step 1 -->
+  <text x="62" y="182" font-family="Georgia, Liberation Serif, serif" font-size="14" font-style="italic" fill="#1B3B2E">I. речь → жесты</text>
+  <g stroke="#1B3B2E" stroke-width="3.2" stroke-linecap="round">
+    <line x1="80" y1="264" x2="80" y2="236"/>
+    <line x1="96" y1="274" x2="96" y2="226"/>
+    <line x1="112" y1="286" x2="112" y2="212"/>
+    <line x1="128" y1="272" x2="128" y2="228"/>
+    <line x1="144" y1="280" x2="144" y2="220"/>
+    <line x1="160" y1="266" x2="160" y2="234"/>
+    <line x1="176" y1="260" x2="176" y2="240"/>
+  </g>
+  <text x="62" y="328" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">Голосовые команды</text>
+  <text x="62" y="348" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">переводятся в позы кисти</text>
+
+  <!-- Connector 1 -->
+  <line x1="226" y1="252" x2="278" y2="252" stroke="#9E744B" stroke-width="1.6"/>
+  <polygon points="278,247 288,252 278,257" fill="#9E744B"/>
+
+  <!-- Step 2: minimal botanical/anatomical hand line-art -->
+  <text x="312" y="182" font-family="Georgia, Liberation Serif, serif" font-size="14" font-style="italic" fill="#1B3B2E">II. механика кисти</text>
+  <g fill="none" stroke="#1B3B2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M368 294 v-36 c0-5 4-9 9-9 h36 c5 0 9 4 9 9 v36 c0 6-5 11-11 11 h-32 c-6 0-11-5-11-11z" fill="#E3EAE4"/>
+    <line x1="376" y1="249" x2="371" y2="218"/>
+    <line x1="389" y1="249" x2="389" y2="208"/>
+    <line x1="402" y1="249" x2="406" y2="213"/>
+    <line x1="414" y1="249" x2="422" y2="225"/>
+    <path d="M368 278 l-20 -18"/>
+  </g>
+  <g fill="#9E744B">
+    <circle cx="371" cy="218" r="3.4"/><circle cx="389" cy="208" r="3.4"/>
+    <circle cx="406" cy="213" r="3.4"/><circle cx="422" cy="225" r="3.4"/>
+    <circle cx="348" cy="260" r="3.4"/>
+  </g>
+  <text x="312" y="328" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">Подвижные пальцы,</text>
+  <text x="312" y="348" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">несколько степеней сжатия</text>
+
+  <!-- Connector 2 -->
+  <line x1="484" y1="252" x2="536" y2="252" stroke="#9E744B" stroke-width="1.6"/>
+  <polygon points="536,247 546,252 536,257" fill="#9E744B"/>
+
+  <!-- Step 3 -->
+  <text x="568" y="182" font-family="Georgia, Liberation Serif, serif" font-size="14" font-style="italic" fill="#1B3B2E">III. обратный перевод</text>
+  <g stroke="#8AA093" stroke-width="1.4">
+    <line x1="590" y1="224" x2="646" y2="242"/><line x1="590" y1="252" x2="646" y2="242"/>
+    <line x1="590" y1="280" x2="646" y2="266"/><line x1="590" y1="252" x2="646" y2="266"/>
+    <line x1="646" y1="242" x2="702" y2="254"/><line x1="646" y1="266" x2="702" y2="254"/>
+  </g>
+  <g fill="#1B3B2E">
+    <circle cx="590" cy="224" r="5"/><circle cx="590" cy="252" r="5"/><circle cx="590" cy="280" r="5"/>
+    <circle cx="646" cy="242" r="6"/><circle cx="646" cy="266" r="6"/>
+  </g>
+  <circle cx="702" cy="254" r="6.5" fill="#9E744B"/>
+  <text x="568" y="328" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">Нейросеть: жесты</text>
+  <text x="568" y="348" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">обратно в текст и речь</text>
+
+  <line x1="58" y1="406" x2="740" y2="406" stroke="#CFCAC0" stroke-width="1"/>
+  <text x="58" y="438" font-family="Liberation Sans, Arial, sans-serif" font-size="13.5" fill="#4F5A53">Аппаратная часть собрана · в работе модель распознавания жестов</text>
+  <text x="740" y="438" text-anchor="end" font-family="Georgia, Liberation Serif, serif" font-size="13.5" font-style="italic" fill="#1B3B2E">ИТМО · ГУАП</text>
+</svg>
